@@ -1,6 +1,6 @@
 # Meu Portfólio - Albert Santos 🚀
 
-Este é o repositório do meu portfólio pessoal, desenvolvido como parte das atividades da disciplina (insira o nome da disciplina, ex: Desenvolvimento Web) no Centro de Informática (CIn) da UFPE. O site apresenta minha trajetória acadêmica, projetos e objetivos profissionais.
+Este é o repositório do meu portfólio pessoal, desenvolvido como parte das atividades da disciplina Desenvolvimento de software no Centro de Informática (CIn) da UFPE. O site apresenta minha trajetória acadêmica, projetos e objetivos profissionais.
 
 ## 🔗 Link do Projeto
 [Acesse meu portfólio aqui](https://cin.ufpe.br/~ass13/)
