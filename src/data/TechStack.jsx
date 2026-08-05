@@ -1,4 +1,4 @@
-import FadeInSection from "../animations/FadeInSection";
+import FadeInSection from "../components/ui/animations/FadeInSection";
 import Badge from "../ui/Badge";
 import { techGroups } from "../../data/techStack";
 

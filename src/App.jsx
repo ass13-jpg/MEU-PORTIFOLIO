@@ -3,6 +3,7 @@ import Footer from "./components/layout/Footer";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import TechStack from "./components/sections/TechStack";
+import ProjectsGrid from "./components/sections/projects/ProjectsGrid";
 
 export default function App() {
   return (
@@ -12,6 +13,7 @@ export default function App() {
         <Hero />
         <About />
         <TechStack />
+        <ProjectsGrid />
       </main>
       <Footer />
     </div>
