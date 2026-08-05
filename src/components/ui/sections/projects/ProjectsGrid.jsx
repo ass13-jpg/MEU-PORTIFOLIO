@@ -1,8 +1,8 @@
 import { useState } from "react";
 import FadeInSection from "../../animations/FadeInSection";
-import ProjectCard from "./ProjectCard";
-import ProjectModal from "./ProjectModal";
-import { projects } from "../../../data/projects";
+import ProjectCard from "../../../sections/projects/ProjectCard";
+import ProjectModal from "../../../sections/projects/ProjectModal";
+import { projects } from "../../../../data/projects";
 
 export default function ProjectsGrid() {
   const [active, setActive] = useState(null);

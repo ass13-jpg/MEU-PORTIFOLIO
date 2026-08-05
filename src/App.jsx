@@ -4,6 +4,8 @@ import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import TechStack from "./components/sections/TechStack";
 import ProjectsGrid from "./components/sections/projects/ProjectsGrid";
+import DeployStrategy from "./components/sections/DeployStrategy";
+import ReleaseNotes from "./components/sections/ReleaseNotes";
 
 export default function App() {
   return (
@@ -14,6 +16,8 @@ export default function App() {
         <About />
         <TechStack />
         <ProjectsGrid />
+        <DeployStrategy />
+        <ReleaseNotes />
       </main>
       <Footer />
     </div>
