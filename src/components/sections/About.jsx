@@ -1,62 +1,86 @@
-import FadeInSection from "../ui/animations/FadeInSection";
+import { Coffee, Terminal, Cpu, Wrench } from "lucide-react";
+import FadeInSection from "../animations/FadeInSection";
+import albertFoto from "../../assets/albert-foto.png";
 
-const TIMELINE = [
-  { year: "2019", label: "Técnico em Redes de Computadores" },
-  { year: "2022", label: "Início em Sistemas de Informação — CIn-UFPE" },
-  { year: "Hoje", label: "Engenharia de Software Fullstack" },
+const TIMELINE_SHORT = [
+  { year: "2022 — 2024", label: "Técnico em Redes de Computadores" },
+  { year: "2025.2 — Atual", label: "Sistemas de Informação — CIn-UFPE (3º Período)" },
 ];
 
-export default function About() {
-  return (
-    <section id="sobre" className="border-t border-border py-24">
-      <div className="mx-auto max-w-5xl px-6">
-        <FadeInSection>
-          <p className="font-mono text-[13px] text-signal">// sobre mim</p>
-        </FadeInSection>
+const FUN_FACTS = [
+  { icon: Coffee, text: "Café é considerado dependência de build essencial." },
+  { icon: Terminal, text: "Acha mais intuitivo debugar pacotes na rede do que centralizar div em CSS." },
+  { icon: Cpu, text: "Os bugs mais complexos em C++ e backend costumam ser resolvidos de madrugada." },
+  { icon: Wrench, text: "Suporte oficial de TI para amigos e família desde os tempos do curso técnico." },
+];
 
-        <div className="mt-6 grid gap-12 lg:grid-cols-[1.3fr_0.7fr]">
-          <FadeInSection delay={0.1}>
-            <div className="space-y-5 text-[15px] leading-relaxed text-muted">
+export default function Bio() {
+  return (
+    <section id="sobre" className="bg-paper py-24 text-paper-ink">
+      <div className="mx-auto max-w-5xl px-6">
+        <div className="grid gap-14 lg:grid-cols-[1fr_0.85fr] lg:items-center">
+          <FadeInSection>
+            <p className="font-mono text-[13px] text-signal">// sobre mim</p>
+            <h2 className="mt-3 font-display text-3xl font-semibold text-balance sm:text-4xl">
+              Hey! 👋
+            </h2>
+
+            <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-paper-muted">
               <p>
-                Minha jornada começou nas redes — entendendo como pacotes
-                trafegam, como servidores se comunicam, como uma
-                infraestrutura se mantém de pé. Formado como{" "}
-                <strong className="font-medium text-ink">
-                  Técnico em Redes de Computadores
-                </strong>{" "}
-                antes de entrar em{" "}
-                <strong className="font-medium text-ink">
-                  Sistemas de Informação no CIn-UFPE
-                </strong>
-                , carrego essa base para todo sistema que construo.
+                Sou o <strong className="font-medium text-paper-ink">Albert Santos</strong>,
+                de Recife. Minha trajetória na tecnologia começou na base: conclui a formação como 
+                <strong className="font-medium text-paper-ink"> Técnico em Redes de Computadores (2022–2024)</strong>,
+                dominando protocolos, arquitetura de servidores e infraestrutura na prática.
               </p>
               <p>
-                Enquanto boa parte dos desenvolvedores enxerga a
-                infraestrutura como uma caixa preta, eu já a projetei,
-                configurei e mantive. Isso muda a forma como escrevo código:
-                penso em performance, segurança e escalabilidade desde a
-                primeira linha — não como um ajuste de última hora.
+                Em <strong className="font-medium text-paper-ink">2025.2, ingressei em Sistemas de Informação no CIn-UFPE</strong> e 
+                atualmente estou no <strong className="font-medium text-paper-ink">3º período</strong>. 
+                Unifico essa bagagem de redes com o desenvolvimento de software moderno de alta escala.
               </p>
               <p>
-                Hoje transito entre React, Node.js, FastAPI, C++ e Docker,
-                sempre buscando a interseção entre bom design de software e
-                infraestrutura confiável.
+                Enquanto muitos desenvolvedores tratam a infraestrutura como uma caixa preta, eu crio soluções 
+                <strong className="font-medium text-paper-ink"> fullstack e cloud-native</strong> conectando
+                desenvolvimento moderno a uma infraestrutura confiável.
               </p>
             </div>
-          </FadeInSection>
 
-          <FadeInSection delay={0.2}>
-            <ol className="space-y-6 border-l border-border pl-6">
-              {TIMELINE.map((t) => (
-                <li key={t.year} className="relative">
-                  <span className="absolute -left-[27px] top-1 h-2.5 w-2.5 rounded-full border-2 border-signal bg-bg" />
-                  <p className="font-mono text-[12px] text-signal">{t.year}</p>
-                  <p className="mt-1 text-sm text-ink">{t.label}</p>
+            <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
+              {TIMELINE_SHORT.map((t) => (
+                <li key={t.year} className="flex items-baseline gap-2">
+                  <span className="font-mono text-[12px] font-bold text-signal">{t.year}</span>
+                  <span className="text-sm font-medium text-paper-ink">{t.label}</span>
                 </li>
               ))}
-            </ol>
+            </ul>
+          </FadeInSection>
+
+          <FadeInSection delay={0.15} className="relative mx-auto w-full max-w-sm">
+            <div className="absolute inset-0 -z-10 translate-x-4 translate-y-4 rounded-[2rem] bg-signal/15" />
+            <div className="absolute inset-0 -z-10 -translate-x-3 -translate-y-3 rounded-[2rem] border border-paper-border" />
+            <img
+              src={albertFoto}
+              alt="Albert Santos"
+              className="w-full rounded-[2rem] object-cover"
+            />
           </FadeInSection>
         </div>
+
+        <FadeInSection delay={0.1} className="mt-16">
+          <p className="mb-4 text-xs uppercase tracking-wider text-paper-muted">
+            Fatos aleatórios
+          </p>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {FUN_FACTS.map((f, i) => (
+              <div
+                key={i}
+                className="flex items-start gap-3 rounded-xl border border-paper-border bg-white/60 p-4"
+              >
+                <f.icon size={18} className="mt-0.5 shrink-0 text-signal" />
+                <p className="text-sm text-paper-muted">{f.text}</p>
+              </div>
+            ))}
+          </div>
+        </FadeInSection>
       </div>
     </section>
   );

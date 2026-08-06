@@ -1,14 +1,18 @@
 export const techGroups = [
   {
-    label: "Frontend",
-    items: ["React", "JavaScript", "Tailwind CSS", "HTML5/CSS3"]
+    category: "Frontend",
+    items: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
   },
   {
-    label: "Backend",
-    items: ["Python", "FastAPI", "PostgreSQL", "Node.js"]
+    category: "Backend",
+    items: ["Node.js", "Python 3.12+", "FastAPI", "C++", "Express"],
   },
   {
-    label: "Ferramentas & DevOps",
-    items: ["Git", "Docker", "VS Code", "Vercel"]
-  }
+    category: "Database",
+    items: ["PostgreSQL", "MongoDB", "Redis"],
+  },
+  {
+    category: "Tools & Infra",
+    items: ["Docker", "GitHub Actions", "Linux", "Vercel", "Nginx"],
+  },
 ];

@@ -1,32 +1,22 @@
-import FadeInSection from "../ui/animations/FadeInSection";
-import Badge from "../ui/Badge";
+import FadeInSection from "../animations/FadeInSection";
 import { techGroups } from "../../data/techStack";
 
 export default function TechStack() {
-  return (
-    <section id="stack" className="border-t border-border py-24">
-      <div className="mx-auto max-w-5xl px-6">
-        <FadeInSection>
-          <p className="font-mono text-[13px] text-signal">// stack</p>
-          <h2 className="mt-3 font-display text-2xl font-semibold text-ink">
-            Ferramentas que uso no dia a dia
-          </h2>
-        </FadeInSection>
+  const allTech = techGroups.flatMap((g) => g.items);
 
-        <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {techGroups.map((group, i) => (
-            <FadeInSection key={group.label} delay={i * 0.05}>
-              <p className="mb-3 text-xs uppercase tracking-wider text-muted">
-                {group.label}
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {group.items.map((item) => (
-                  <Badge key={item}>{item}</Badge>
-                ))}
-              </div>
-            </FadeInSection>
+  return (
+    <section className="border-y border-paper-border bg-paper-alt py-8">
+      <div className="mx-auto max-w-5xl px-6">
+        <FadeInSection className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+          {allTech.map((item) => (
+            <span
+              key={item}
+              className="font-mono text-[12px] text-paper-muted"
+            >
+              {item}
+            </span>
           ))}
-        </div>
+        </FadeInSection>
       </div>
     </section>
   );
