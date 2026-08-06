@@ -3,21 +3,24 @@ import Footer from "./components/layout/Footer";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import TechStack from "./components/sections/TechStack";
+import SectionDivider from "./components/sections/SectionDivider";
 import ProjectsGrid from "./components/sections/projects/ProjectsGrid";
 import DeployStrategy from "./components/sections/DeployStrategy";
-import ReleaseNotes from "./components/sections/ReleaseNotes";
+import Timeline from "./components/sections/Timeline";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-bg">
+    <div id="top" className="min-h-screen bg-bg">
       <Navbar />
       <main>
         <Hero />
         <About />
         <TechStack />
+        <SectionDivider id="projetos" eyebrow="// portfólio" title="O que eu já construí" />
         <ProjectsGrid />
         <DeployStrategy />
-        <ReleaseNotes />
+        <SectionDivider id="trajetoria" eyebrow="// linha do tempo" title="Trajetória" />
+        <Timeline />
       </main>
       <Footer />
     </div>
