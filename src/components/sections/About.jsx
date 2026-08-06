@@ -27,20 +27,20 @@ export default function Bio() {
 
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-paper-muted">
               <p>
-                Sou o <strong className="font-medium text-paper-ink">Albert Santos</strong>,
-                de Recife. Minha trajetória na tecnologia começou na base: conclui a formação como 
+                Sou <strong className="font-medium text-paper-ink">Albert Santos</strong>,
+                de Recife. Minha trajetória na tecnologia começou pela base: conclui a formação como 
                 <strong className="font-medium text-paper-ink"> Técnico em Redes de Computadores (2022–2024)</strong>,
                 dominando protocolos, arquitetura de servidores e infraestrutura na prática.
               </p>
               <p>
-                Em <strong className="font-medium text-paper-ink">2025.2, ingressei em Sistemas de Informação no CIn-UFPE</strong> e 
+                Em <strong className="font-medium text-paper-ink">setembro de 2025, ingressei em Sistemas de Informação no CIn-UFPE</strong> e 
                 atualmente estou no <strong className="font-medium text-paper-ink">3º período</strong>. 
                 Unifico essa bagagem de redes com o desenvolvimento de software moderno de alta escala.
               </p>
               <p>
                 Enquanto muitos desenvolvedores tratam a infraestrutura como uma caixa preta, eu crio soluções 
                 <strong className="font-medium text-paper-ink"> fullstack e cloud-native</strong> conectando
-                desenvolvimento moderno a uma infraestrutura confiável.
+                desenvolvimento a uma infraestrutura confiável.
               </p>
             </div>
 
