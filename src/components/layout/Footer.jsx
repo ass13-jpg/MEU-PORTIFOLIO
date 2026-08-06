@@ -1,10 +1,22 @@
 import { Github, Linkedin, Mail } from "lucide-react";
+import ParticleField from "../canvas/ParticleField";
+import FadeInSection from "../animations/FadeInSection";
+
+const SITE_LINKS = [
+  { href: "#top", label: "Início" },
+  { href: "#sobre", label: "Sobre" },
+  { href: "#projetos", label: "Projetos" },
+  { href: "#trajetoria", label: "Trajetória" },
+];
 
 export default function Footer() {
   return (
-    <footer id="contato" className="border-t border-border">
-      <div className="mx-auto max-w-5xl px-6 py-16">
-        <div className="flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
+    <footer id="contato" className="relative overflow-hidden bg-bg py-20">
+      <ParticleField density={40} interactive={false} className="opacity-60" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,transparent_0%,#0B0F14_75%)]" />
+
+      <div className="relative mx-auto max-w-5xl px-6">
+        <FadeInSection className="flex flex-col items-start justify-between gap-8 border-b border-border pb-12 sm:flex-row sm:items-end">
           <div>
             <p className="font-mono text-[12px] text-signal">// vamos conversar</p>
             <h2 className="mt-3 max-w-md font-display text-3xl font-semibold text-ink text-balance">
@@ -36,12 +48,41 @@ export default function Footer() {
               <Github size={16} /> GitHub
             </a>
           </div>
-        </div>
+        </FadeInSection>
 
-        <div className="mt-16 flex flex-col gap-2 border-t border-border pt-6 font-mono text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Albert Santos — build v2.0.0</p>
-          <p>Recife, PE — Brasil</p>
-        </div>
+        <FadeInSection
+          delay={0.1}
+          className="grid grid-cols-2 gap-8 pt-10 sm:grid-cols-3"
+        >
+          <div>
+            <p className="mb-3 text-xs uppercase tracking-wider text-muted">Contato</p>
+            <ul className="space-y-2 text-sm text-muted">
+              <li>
+                <a href="mailto:ass13@ufpe.br" className="hover:text-ink">
+                  ass13@ufpe.br
+                </a>
+              </li>
+              <li>Recife, PE — Brasil</li>
+            </ul>
+          </div>
+
+          <div>
+            <p className="mb-3 text-xs uppercase tracking-wider text-muted">Mapa do site</p>
+            <ul className="space-y-2 text-sm text-muted">
+              {SITE_LINKS.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} className="hover:text-ink">
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </FadeInSection>
+
+        <p className="mt-14 font-mono text-[12px] text-muted">
+          © {new Date().getFullYear()} Albert Santos — build v2.0.0
+        </p>
       </div>
     </footer>
   );
