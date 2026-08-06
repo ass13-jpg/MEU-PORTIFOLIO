@@ -10,7 +10,7 @@ const TIMELINE_SHORT = [
 const FUN_FACTS = [
   { icon: Coffee, text: "Café é considerado dependência de build essencial." },
   { icon: Terminal, text: "Acha mais intuitivo debugar pacotes na rede do que centralizar div em CSS." },
-  { icon: Cpu, text: "Os bugs mais complexos em C++ e backend costumam ser resolvidos de madrugada." },
+  { icon: Cpu, text: "Os bugs mais complexos em C++ e javascript (backend) costumam ser resolvidos de madrugada." },
   { icon: Wrench, text: "Suporte oficial de TI para amigos e família desde os tempos do curso técnico." },
 ];
 

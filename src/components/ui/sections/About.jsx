@@ -2,7 +2,7 @@ import FadeInSection from "../animations/FadeInSection";
 
 const TIMELINE = [
   { year: "2019", label: "Técnico em Redes de Computadores" },
-  { year: "2022", label: "Início em Sistemas de Informação — CIn-UFPE" },
+  { year: "2022", label: "Graduando em Sistemas de Informação — CIn-UFPE" },
   { year: "Hoje", label: "Engenharia de Software Fullstack" },
 ];
 
