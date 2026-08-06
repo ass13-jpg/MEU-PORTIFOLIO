@@ -1,9 +1,13 @@
+import { Stethoscope, Sparkles, Cpu, Gamepad2 } from "lucide-react";
+
 export const projects = [
   {
     id: "clinidesk",
     number: "01",
     title: "CliniDesk",
     category: "Fullstack · Web Saúde",
+    icon: Stethoscope,
+    color: "proj-blue",
     tagline:
       "Gestão de agendamentos para clínicas multi-setoriais, com alertas de horário em tempo real e autenticação segura.",
     description:
@@ -25,6 +29,8 @@ export const projects = [
     number: "02",
     title: "SynapseEdu",
     category: "Fullstack · IA Pedagógica",
+    icon: Sparkles,
+    color: "proj-violet",
     tagline:
       "Plataforma de acervo educacional que usa um LLM para gerar descrições e tags automaticamente, acelerando a catalogação de conteúdo.",
     description:
@@ -46,6 +52,8 @@ export const projects = [
     number: "03",
     title: "SmartHome.cin",
     category: "C++ Backend · Simulador IoT",
+    icon: Cpu,
+    color: "proj-coral",
     tagline:
       "Simulador de casa inteligente que resolve a interoperabilidade entre dispositivos IoT de fabricantes diferentes via um Hub central em C++.",
     description:
@@ -66,6 +74,8 @@ export const projects = [
     number: "04",
     title: "StrangerCings",
     category: "Python & Pygame · Jogo 2D",
+    icon: Gamepad2,
+    color: "proj-dark",
     tagline:
       "Endless runner 2D ambientado no CIn-UFPE, com geração procedural de obstáculos e trilha sonora dinâmica inspirada em Stranger Things.",
     description:
