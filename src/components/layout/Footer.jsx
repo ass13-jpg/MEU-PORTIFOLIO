@@ -24,12 +24,19 @@ export default function Footer() {
             </h2>
           </div>
 
+          {/* ALTERAÇÃO 1: Adicionados os dois botões de e-mail na área superior */}
           <div className="flex flex-wrap gap-3">
             <a
-              href="mailto:ass13@ufpe.br"
+              href="mailto:ass13@cin.ufpe.br"
               className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2.5 text-sm text-ink transition-colors hover:border-signal/40"
             >
-              <Mail size={16} /> ass13@ufpe.br
+              <Mail size={16} /> ass13@cin.ufpe.br
+            </a>
+            <a
+              href="mailto:albertsantos.s.t.i@gmail.com"
+              className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2.5 text-sm text-ink transition-colors hover:border-signal/40"
+            >
+              <Mail size={16} /> albertsantos.s.t.i@gmail.com
             </a>
             <a
               href="https://linkedin.com/in/albert-santos-01a6982b0/"
@@ -54,12 +61,18 @@ export default function Footer() {
           delay={0.1}
           className="grid grid-cols-2 gap-8 pt-10 sm:grid-cols-3"
         >
+          {/* ALTERAÇÃO 2: Adicionados os dois e-mails na coluna de Contato */}
           <div>
             <p className="mb-3 text-xs uppercase tracking-wider text-muted">Contato</p>
             <ul className="space-y-2 text-sm text-muted">
               <li>
-                <a href="mailto:ass13@ufpe.br" className="hover:text-ink">
-                  ass13@ufpe.br
+                <a href="mailto:ass13@cin.ufpe.br" className="hover:text-ink">
+                  ass13@cin.ufpe.br
+                </a>
+              </li>
+              <li>
+                <a href="mailto:albertsantos.s.t.i@gmail.com" className="hover:text-ink">
+                  albertsantos.s.t.i@gmail.com
                 </a>
               </li>
               <li>Recife, PE — Brasil</li>
